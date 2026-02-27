@@ -5,6 +5,7 @@
 #ifndef PRACTICE_NACLID_27_02_ASPIRANT_H
 #define PRACTICE_NACLID_27_02_ASPIRANT_H
 #include "MyString.h"
+#include "Student.h"
 
 class Aspirant : public Student {
 private:
@@ -12,6 +13,9 @@ private:
 
 public:
     Aspirant();
+    Aspirant(const MyString& work, const MyString& n, const MyString& s, const MyString& v, int a);
+
+    void Show() const;
 
 
 };
